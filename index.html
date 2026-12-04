@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Think Twice | Intelligence Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">THINK<span>TWICE.</span></div>
+
+    <p class="sidebar-label">WORKSPACE</p>
+
+    <nav>
+      <a href="#home" class="active">⌂ &nbsp; Dashboard</a>
+      <a href="#checker">⌕ &nbsp; Investigation</a>
+      <a href="#reports">▤ &nbsp; My Reports</a>
+      <a href="#learning">◇ &nbsp; Knowledge Center</a>
+      <a href="#about">ⓘ &nbsp; About Project</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <span class="status-dot"></span>
+      Local Demo Environment
+      <small>Think Twice v1.0</small>
+    </div>
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- HEADER -->
+    <header class="topbar" id="home">
+      <div>
+        <p class="eyebrow">INTELLIGENCE PLATFORM / 01</p>
+        <h2>Dashboard</h2>
+      </div>
+
+      <div class="top-status">
+        <span></span> SYSTEM READY
+      </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="welcome-section">
+
+      <div class="welcome-text">
+        <p class="eyebrow">THINK BEFORE YOU SHARE</p>
+
+        <h1>
+          Question the News.<br>
+          <span>Discover the Facts.</span>
+        </h1>
+
+        <p>
+          Explore online information through a structured
+          verification process. Examine sources, investigate
+          evidence, and make more informed decisions.
+        </p>
+
+        <a href="#checker" class="primary-button">
+          Start Investigation <span>→</span>
+        </a>
+      </div>
+
+      <div class="visual-panel">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="core-symbol">
+          T<span>²</span>
+        </div>
+
+        <div class="visual-caption">
+          DIGITAL INTELLIGENCE
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- INVESTIGATION WORKSPACE -->
+    <section class="investigation-workspace" id="checker">
+
+      <div class="workspace-header">
+        <div>
+          <p class="eyebrow">LIVE INVESTIGATION / 02</p>
+          <h2>News Investigation</h2>
+          <p>Analyze a claim through four verification stages.</p>
+        </div>
+
+        <div class="workspace-id">
+          CASE Nº 001
+        </div>
+      </div>
+
+
+      <!-- INPUT DATA -->
+      <div class="investigation-input">
+
+        <div class="input-heading">
+          <span>01 — INPUT DATA</span>
+          <span>NEW INVESTIGATION</span>
+        </div>
+
+        <label for="newsInput">NEWS CLAIM</label>
+
+        <textarea
+          id="newsInput"
+          placeholder="Paste the news or claim you want to investigate..."
+        ></textarea>
+
+
+        <div class="input-details">
+
+          <div>
+            <label for="sourceInput">
+              SOURCE URL <span>(OPTIONAL)</span>
+            </label>
+
+            <input
+              id="sourceInput"
+              type="url"
+              placeholder="https://example.com"
+            >
+          </div>
+
+          <div>
+            <label for="dateInput">
+              PUBLICATION DATE <span>(OPTIONAL)</span>
+            </label>
+
+            <input id="dateInput" type="date">
+          </div>
+
+        </div>
+
+        <button id="checkButton" class="primary-button">
+          START INVESTIGATION →
+        </button>
+
+        <div id="result" aria-live="polite"></div>
+
+      </div>
+
+
+      <!-- VERIFICATION NETWORK -->
+      <div class="verification-map">
+
+        <div class="map-heading">
+          <div>
+            <p class="eyebrow">02 — VERIFICATION NETWORK</p>
+            <h3>Investigation Framework</h3>
+          </div>
+
+          <span>4 ANALYSIS MODULES</span>
+        </div>
+
+
+        <div class="verification-grid">
+
+          <article class="verification-node">
+            <span class="node-index">01</span>
+            <div class="node-symbol">⌕</div>
+            <h3>Source Verification</h3>
+            <p>Examine the publisher and source credibility.</p>
+            <span class="node-state">AWAITING REVIEW</span>
+          </article>
+
+
+          <article class="verification-node">
+            <span class="node-index">02</span>
+            <div class="node-symbol">◷</div>
+            <h3>Date Verification</h3>
+            <p>Examine the publication date and context.</p>
+            <span class="node-state">AWAITING REVIEW</span>
+          </article>
+
+
+          <article class="verification-node">
+            <span class="node-index">03</span>
+            <div class="node-symbol">⌗</div>
+            <h3>Evidence Analysis</h3>
+            <p>Review the supporting evidence and references.</p>
+            <span class="node-state">AWAITING REVIEW</span>
+          </article>
+
+
+          <article class="verification-node">
+            <span class="node-index">04</span>
+            <div class="node-symbol">⇄</div>
+            <h3>Cross Verification</h3>
+            <p>Compare information across independent sources.</p>
+            <span class="node-state">AWAITING REVIEW</span>
+          </article>
+
+        </div>
+
+      </div>
+
+
+      <div class="investigation-note">
+        <span>ⓘ</span>
+        <p>
+          Think Twice supports critical evaluation.
+          It does not declare a claim true or false
+          without sufficient supporting evidence.
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- REPORTS -->
+    <section class="reports-section" id="reports">
+
+      <div class="section-heading">
+        <p class="eyebrow">INVESTIGATION HISTORY / 03</p>
+        <h2>My Reports</h2>
+        <p>Access your previously reviewed claims and analysis summaries.</p>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-icon">▤</div>
+        <h3>No reports yet</h3>
+        <p>Your investigation reports will appear here.</p>
+        <a href="#checker">Start your first investigation →</a>
+      </div>
+
+    </section>
+
+
+    <!-- LEARNING CENTER -->
+    <section class="learning-section" id="learning">
+
+      <div class="section-heading">
+        <p class="eyebrow">DIGITAL AWARENESS / 04</p>
+        <h2>Knowledge Center</h2>
+        <p>Build better habits for evaluating online information.</p>
+      </div>
+
+      <div class="learning-grid">
+
+        <article class="learning-card">
+          <span>01 / SOURCE</span>
+          <h3>Identify the Source</h3>
+          <p>Check who published the information and whether the publisher is identifiable.</p>
+        </article>
+
+        <article class="learning-card">
+          <span>02 / CONTEXT</span>
+          <h3>Check the Context</h3>
+          <p>Review the original date and understand the full context of the story.</p>
+        </article>
+
+        <article class="learning-card">
+          <span>03 / EVIDENCE</span>
+          <h3>Look for Evidence</h3>
+          <p>Search for reliable references and information that supports the claim.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+      <p class="eyebrow">ABOUT THE PROJECT / 05</p>
+
+      <h2>Information deserves investigation.</h2>
+
+      <p>
+        Think Twice is a digital awareness project designed
+        to encourage critical thinking and responsible
+        information sharing. It guides users through
+        a structured process for examining online claims.
+      </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+      THINK TWICE © 2026 — THINK CRITICALLY. SHARE RESPONSIBLY.
+    </footer>
+
+  </main>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
